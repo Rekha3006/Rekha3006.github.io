@@ -328,7 +328,7 @@ footer{background:var(--ink);color:rgba(255,255,255,.5);padding:1.8rem 2.5rem;di
     <p class="sec-sub">3+ years building batch and streaming data pipelines on AWS and Azure.</p>
     <div class="about-grid">
       <div class="about-txt reveal">
-        <p>I'm a <strong>Data Engineer</strong> with 3+ years of experience designing scalable batch and real-time streaming ETL pipelines across AWS and Azure. I work end to end: ingestion with Kafka, AWS Glue and Azure Data Factory, transformation with PySpark and dbt, multi-tier Delta Lake storage, and warehousing in Snowflake and Azure Synapse.</p>
+        <p>I'm a <strong>Data Engineer</strong> with 3+ years of experience designing scalable batch and real-time streaming ETL pipelines across AWS and Azure. I work end to end: ingestion with Kafka, AWS Glue and Azure Data Factory, stream processing with Flink, transformation with PySpark and dbt, Delta Lake and Iceberg lakehouse storage, and warehousing in Snowflake, Redshift and Azure Synapse.</p>
         <p>At <strong>Cigna Healthcare</strong>, I build HIPAA-compliant pipelines for claims, pharmacy and clinical EHR data, ingesting 3.5 TB a day through 35+ Airflow DAGs and cutting batch processing time by 32% while holding 99.9% pipeline uptime.</p>
         <p>Previously at <strong>Deloitte</strong>, I built e-commerce clickstream ingestion handling 470M+ events a day at peak and kept 47+ daily Airflow DAGs running with automated alerting and retries.</p>
         <p>I'm also a <strong>published researcher (Springer, 2023)</strong> in deep learning, with a diabetic retinopathy detection model achieving 92% accuracy on 10,000+ retinal images.</p>
@@ -351,14 +351,14 @@ footer{background:var(--ink);color:rgba(255,255,255,.5);padding:1.8rem 2.5rem;di
   <div class="si">
     <div class="sec-lbl">Technical Skills</div>
     <h2 class="sec-title">What I Work With</h2>
-    <p class="sec-sub">A data engineering toolkit spanning big data processing, streaming, orchestration, lakehouse storage and cloud.</p>
+    <p class="sec-sub">A data engineering toolkit spanning big data processing, streaming and CDC, orchestration, lakehouse storage, governance and cloud.</p>
     <div class="sk-grid">
-      <div class="sk-card reveal"><div class="sk-hd"><div class="sk-ic ic-py">⚡</div><div><div class="sk-ttl">Big Data &amp; Streaming</div><div class="sk-sub">Core Expertise</div></div></div><div class="sk-tags"><span class="sk-tag">Apache Spark</span><span class="sk-tag">PySpark</span><span class="sk-tag">Apache Kafka</span><span class="sk-tag">Stateful Window Aggregations</span><span class="sk-tag">Azure Databricks</span></div></div>
+      <div class="sk-card reveal"><div class="sk-hd"><div class="sk-ic ic-py">⚡</div><div><div class="sk-ttl">Big Data &amp; Streaming</div><div class="sk-sub">Core Expertise</div></div></div><div class="sk-tags"><span class="sk-tag">Apache Spark</span><span class="sk-tag">PySpark</span><span class="sk-tag">Trino</span><span class="sk-tag">Apache Kafka</span><span class="sk-tag">Apache Flink</span><span class="sk-tag">Confluent Schema Registry</span><span class="sk-tag">Debezium (CDC)</span><span class="sk-tag">Azure Databricks</span></div></div>
       <div class="sk-card reveal"><div class="sk-hd"><div class="sk-ic ic-au">⚙️</div><div><div class="sk-ttl">Orchestration &amp; ETL</div><div class="sk-sub">Pipelines</div></div></div><div class="sk-tags"><span class="sk-tag">Apache Airflow</span><span class="sk-tag">AWS Glue</span><span class="sk-tag">Azure Data Factory</span><span class="sk-tag">dbt</span><span class="sk-tag">Retries &amp; Alerting</span></div></div>
-      <div class="sk-card reveal"><div class="sk-hd"><div class="sk-ic ic-db">🗄️</div><div><div class="sk-ttl">Warehousing &amp; Lakehouse</div><div class="sk-sub">Storage &amp; Modeling</div></div></div><div class="sk-tags"><span class="sk-tag">Snowflake</span><span class="sk-tag">Delta Lake</span><span class="sk-tag">Bronze-Silver-Gold</span><span class="sk-tag">Azure Synapse</span><span class="sk-tag">Star Schema</span><span class="sk-tag">Dimensional Modeling</span></div></div>
-      <div class="sk-card reveal"><div class="sk-hd"><div class="sk-ic ic-cl">☁️</div><div><div class="sk-ttl">Cloud &amp; DevOps</div><div class="sk-sub">Platforms &amp; Tooling</div></div></div><div class="sk-tags"><span class="sk-tag">AWS S3</span><span class="sk-tag">CloudWatch</span><span class="sk-tag">ADLS Gen2</span><span class="sk-tag">Docker</span><span class="sk-tag">Terraform</span><span class="sk-tag">Git &amp; CI/CD</span></div></div>
-      <div class="sk-card reveal"><div class="sk-hd"><div class="sk-ic ic-bi">🐍</div><div><div class="sk-ttl">Programming</div><div class="sk-sub">Languages &amp; Libraries</div></div></div><div class="sk-tags"><span class="sk-tag">Python</span><span class="sk-tag">SQL</span><span class="sk-tag">Pandas</span><span class="sk-tag">NumPy</span><span class="sk-tag">JavaScript</span></div></div>
-      <div class="sk-card reveal"><div class="sk-hd"><div class="sk-ic ic-ml">🛡️</div><div><div class="sk-ttl">Data Quality, BI &amp; ML</div><div class="sk-sub">Governance &amp; Analytics</div></div></div><div class="sk-tags"><span class="sk-tag">HIPAA / PII Masking</span><span class="sk-tag">Schema Validation</span><span class="sk-tag">Deduplication</span><span class="sk-tag">Power BI</span><span class="sk-tag">TensorFlow</span><span class="sk-tag">Scikit-learn</span></div></div>
+      <div class="sk-card reveal"><div class="sk-hd"><div class="sk-ic ic-db">🗄️</div><div><div class="sk-ttl">Warehousing &amp; Lakehouse</div><div class="sk-sub">Storage &amp; Modeling</div></div></div><div class="sk-tags"><span class="sk-tag">Snowflake</span><span class="sk-tag">Delta Lake</span><span class="sk-tag">Apache Iceberg</span><span class="sk-tag">Amazon Redshift</span><span class="sk-tag">Azure Synapse</span><span class="sk-tag">BigQuery</span><span class="sk-tag">PostgreSQL</span><span class="sk-tag">Star Schema</span></div></div>
+      <div class="sk-card reveal"><div class="sk-hd"><div class="sk-ic ic-cl">☁️</div><div><div class="sk-ttl">Cloud &amp; DevOps</div><div class="sk-sub">Platforms &amp; Tooling</div></div></div><div class="sk-tags"><span class="sk-tag">AWS</span><span class="sk-tag">Azure</span><span class="sk-tag">GCP</span><span class="sk-tag">Docker</span><span class="sk-tag">Kubernetes (EKS)</span><span class="sk-tag">Terraform</span><span class="sk-tag">GitHub Actions</span><span class="sk-tag">Jenkins</span></div></div>
+      <div class="sk-card reveal"><div class="sk-hd"><div class="sk-ic ic-bi">🐍</div><div><div class="sk-ttl">Programming &amp; AI Data</div><div class="sk-sub">Languages &amp; Infrastructure</div></div></div><div class="sk-tags"><span class="sk-tag">Python</span><span class="sk-tag">SQL</span><span class="sk-tag">Bash / Linux</span><span class="sk-tag">RAG Pipelines</span><span class="sk-tag">pgvector</span><span class="sk-tag">JSON &amp; Avro</span></div></div>
+      <div class="sk-card reveal"><div class="sk-hd"><div class="sk-ic ic-ml">🛡️</div><div><div class="sk-ttl">Data Quality &amp; Governance</div><div class="sk-sub">Quality, Security &amp; BI</div></div></div><div class="sk-tags"><span class="sk-tag">Great Expectations</span><span class="sk-tag">Unity Catalog</span><span class="sk-tag">Microsoft Purview</span><span class="sk-tag">HIPAA / PII Masking</span><span class="sk-tag">Power BI</span><span class="sk-tag">Tableau</span></div></div>
     </div>
   </div>
 </section>
@@ -494,13 +494,14 @@ silver = (raw.<span class="cf">filter</span>(F.<span class="cf">col</span>(<span
         <div class="exp-dot"></div>
         <div class="exp-meta"><span class="exp-dt">Aug 2026 — Present</span><span class="exp-cur">CURRENT</span></div>
         <div class="exp-role">Data Engineer</div>
-        <div class="exp-org">Cigna Healthcare · Texas, USA · Full-time</div>
+        <div class="exp-org">Cigna Healthcare · Texas, USA · Contract</div>
         <div class="exp-card">
           <ul class="exp-ul">
             <li>Consolidated claims and clinical diagnostic records from <strong>15+ regional provider networks</strong> into a centralized AWS cloud data warehouse, ingesting <strong>3.5 TB of daily data</strong> for near-real-time risk adjustment and care management analytics.</li>
             <li>Built Python and PySpark batch ETL pipelines orchestrated via <strong>35+ Apache Airflow DAGs</strong> and AWS Glue, ingesting <strong>800M+ raw claims, pharmacy and clinical EHR events daily</strong> from S3 landing zones into Delta Lake.</li>
             <li>Processed 5+ TB batch runs through PySpark DataFrames in AWS Glue, applying business rules, <strong>HIPAA-compliant PII masking</strong>, automated quality validation and Star Schema modeling across <strong>100+ Snowflake gold tables</strong>.</li>
             <li>Tuned Airflow workflows, CloudWatch monitoring, Spark partitioning, broadcast joins and Snowflake auto-scaling to process 2.5B+ quarterly records, <strong>reducing batch processing time by 32%</strong> at 99.9% pipeline uptime.</li>
+            <li>Architected unstructured clinical note ingestion and <strong>RAG embedding pipelines into pgvector</strong> alongside <strong>Apache Iceberg</strong> tables governed by AWS Glue Data Catalog, with <strong>Great Expectations</strong> quality checks and <strong>GitHub Actions</strong> CI/CD for automated schema validation and zero-downtime deployments.</li>
           </ul>
           <div class="exp-chips"><span class="exp-chip">3.5 TB/day</span><span class="exp-chip">800M+ Events/Day</span><span class="exp-chip">35+ Airflow DAGs</span><span class="exp-chip">32% Faster Batch</span></div>
         </div>
@@ -509,7 +510,7 @@ silver = (raw.<span class="cf">filter</span>(F.<span class="cf">col</span>(<span
         <div class="exp-dot"></div>
         <div class="exp-meta"><span class="exp-dt">Aug 2025 — Apr 2026</span></div>
         <div class="exp-role">Data Engineer</div>
-        <div class="exp-org">Cigna Healthcare · Texas, USA · Full-time</div>
+        <div class="exp-org">Cigna Healthcare · Texas, USA · Internship</div>
         <div class="exp-card">
           <ul class="exp-ul">
             <li>Integrated real-time claims authorization feeds and historical patient encounter logs into an Azure data platform, processing <strong>~250 GB of healthcare data per day</strong> for clinical reporting and fraud detection models.</li>
@@ -518,6 +519,7 @@ silver = (raw.<span class="cf">filter</span>(F.<span class="cf">col</span>(<span
             <li>Built <strong>dbt models</strong> transforming raw healthcare tables into gold dimensional models, publishing curated datasets to Azure Synapse Analytics and Snowflake for BI reporting.</li>
             <li>Implemented PySpark and SQL data quality checks in ADF across <strong>30+ healthcare datasets</strong>, validating missing values, schema changes and duplicates before production loads.</li>
             <li>Tuned Delta Lake tables (OPTIMIZE / Z-ORDER) and Spark executor memory, <strong>reducing query response times by 28%</strong> across clinical risk-scoring dashboards.</li>
+            <li>Enforced real-time producer-consumer data contracts on 2M+ daily Kafka claim streams using <strong>Confluent Schema Registry (Avro)</strong> and <strong>Debezium CDC</strong>, and configured <strong>Databricks Unity Catalog</strong> and <strong>Microsoft Purview</strong> for automated PII lineage and HIPAA compliance.</li>
           </ul>
           <div class="exp-chips"><span class="exp-chip">250 GB/day</span><span class="exp-chip">2M+ Kafka Events/Day</span><span class="exp-chip">30+ Datasets</span><span class="exp-chip">28% Faster Queries</span></div>
         </div>
@@ -535,6 +537,7 @@ silver = (raw.<span class="cf">filter</span>(F.<span class="cf">col</span>(<span
             <li>Laid out the <strong>Bronze-Silver-Gold</strong> storage pattern on S3 with Delta Lake, adding ACID transactions, strict schema checks and time travel for audit logging.</li>
             <li>Loaded gold-layer data into Snowflake with PySpark bulk loaders and modeled sales, inventory and acquisition-channel data into dimensional tables.</li>
             <li>Kept <strong>47+ daily ETL DAGs</strong> running in Airflow with Slack/email alerts and custom retry logic; reworked the daily sales and inventory reconciliation pipeline to run <strong>38% faster</strong>.</li>
+            <li>Migrated high-throughput clickstream processing to <strong>Apache Flink on Amazon EKS (Kubernetes)</strong> with Bash automation, using <strong>Trino</strong> for federated ad-hoc querying across 470M+ daily events and cutting peak holiday reporting latency by <strong>35%</strong>.</li>
           </ul>
           <div class="exp-chips"><span class="exp-chip">470M+ Events/Day</span><span class="exp-chip">2.5 TB/day</span><span class="exp-chip">47+ Airflow DAGs</span><span class="exp-chip">38% Faster</span></div>
         </div>
